@@ -1,0 +1,507 @@
+[
+  {
+    "name": "Macdonald Book Shop",
+    "category": "Books & Games",
+    "website": "https://macdonaldbookshop.com/",
+    "email": "macdonaldbooks@aol.com",
+    "story": "The Macdonald family’s story began with J. Edward and Jessica Macdonald returning to Estes Park with their daughters in 1907. They purchased a log cabin from the Forest Service the next year, and books were originally sold through their mercantile. In 1928, books and school supplies moved into the family’s front parlor. The shop expanded over the years; granddaughter Paula Steige later ran it for more than fifty years. The historic cabin continues to connect readers with Estes Park’s past.",
+    "about": "https://macdonaldbookshop.com/our-story/",
+    "contact": "https://www.visitestespark.com/listings/macdonald-book-shop/5037/",
+    "mkt": "profile-macdonald-book-shop.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/macdonald-book-shop-logo.webp",
+      "url": "https://macdonaldbookshop.com/wp-content/uploads/2021/04/inkwell-logo-150x150.png",
+      "width": 150,
+      "height": 150,
+      "source_page": "https://macdonaldbookshop.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/macdonald-book-shop-photo.webp",
+      "url": "https://macdonaldbookshop.com/wp-content/uploads/2025/09/cropped-website-option.jpg",
+      "width": 1000,
+      "height": 289,
+      "source_page": "https://macdonaldbookshop.com/"
+    },
+    "slug": "macdonald-book-shop"
+  },
+  {
+    "name": "Aspen & Evergreen Gallery",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.aspenandevergreen.com/",
+    "email": "info@aspenandevergreen.com",
+    "story": "This downtown gallery brings together art and artisan-made goods with a Colorado connection. Its collection offers a way to discover local creativity through artwork and gifts rather than a conventional souvenir selection.",
+    "about": "https://www.aspenandevergreen.com/",
+    "contact": "https://www.aspenandevergreen.com/",
+    "mkt": "profile-aspen-evergreen-gallery.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/aspen-evergreen-gallery-logo.webp",
+      "url": "https://static.wixstatic.com/media/836ee1_1d4a0ca522c4466a92ce0888895fc670~mv2.jpg/v1/fill/w_709,h_95,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/aspen_evergreen_logo.jpg",
+      "width": 709,
+      "height": 95,
+      "source_page": "https://www.aspenandevergreen.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/aspen-evergreen-gallery-photo.webp",
+      "url": "https://static.wixstatic.com/media/836ee1_85c9c3a16d7c4a1087a869c3d9d6e8fb~mv2_d_2794_1668_s_2.jpg/v1/fill/w_2500,h_1492,al_c/836ee1_85c9c3a16d7c4a1087a869c3d9d6e8fb~mv2_d_2794_1668_s_2.jpg",
+      "width": 2500,
+      "height": 1492,
+      "source_page": "https://www.aspenandevergreen.com/"
+    },
+    "slug": "aspen-evergreen-gallery"
+  },
+  {
+    "name": "Earthwood Collections",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.earthwoodgalleries.com/",
+    "email": "info@earthwoodcollections.com",
+    "story": "Earthwood celebrates American-made fine art and craft in downtown Estes Park. Its gallery displays varied work including pottery, paintings, jewelry, photography, art glass and metalwork, giving visitors opportunities to discover individual makers.",
+    "about": "https://www.earthwoodgalleries.com/earthwood-collections/",
+    "contact": "https://www.visitestespark.com/listings/earthwood-collections/130/",
+    "mkt": "profile-earthwood-collections.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/earthwood-collections-logo.webp",
+      "url": "https://www.earthwoodgalleries.com/product_images/treelogoweb1_1398372293__76662.jpg",
+      "width": 250,
+      "height": 100,
+      "source_page": "https://www.earthwoodgalleries.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/earthwood-collections-photo.webp",
+      "url": "https://cdn10.bigcommerce.com/s-qnmpt/product_images/uploaded_images/extec2024front53sm.jpg",
+      "width": 2448,
+      "height": 2448,
+      "source_page": "https://www.earthwoodgalleries.com/earthwood-collections/"
+    },
+    "slug": "earthwood-collections"
+  },
+  {
+    "name": "Mountain Blown Glass",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://mountainblownglass.net/",
+    "email": "mountainblownglass@gmail.com",
+    "story": "Dave Clifton began Mountain Blown Glass in a private studio set up in a detached garage in the early 2000s. From there, he traveled to show his work around Colorado. Today the family-operated business introduces visitors to glassmaking through finished pieces, specialty glasswork and an opportunity to experience the craft.",
+    "about": "https://mountainblownglass.net/about-us/",
+    "contact": "https://mountainblownglass.net/contact-us/",
+    "mkt": "profile-mountain-blown-glass.html",
+    "location": null,
+    "slug": "mountain-blown-glass"
+  },
+  {
+    "name": "Patterson Glassworks Studio & Gallery",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.glassworksofestespark.com/",
+    "email": "pattersonglassworks@gmail.com",
+    "story": "Glass artist Garth Mudge opened the original Glassworks in 1986. After relocating from Moraine Avenue to West Elkhorn Avenue in the early 1990s, it continued to introduce visitors to live glassblowing and give aspiring artists a place to learn. Gerald Patterson began volunteering in 1997 and became the owner in late 2012, carrying the studio’s tradition forward.",
+    "about": "https://www.glassworksofestespark.com/about",
+    "contact": "https://www.glassworksofestespark.com/about",
+    "mkt": "profile-patterson-glassworks-studio-gallery.html",
+    "location": null,
+    "photo": {
+      "path": "assets/businesses/patterson-glassworks-studio-gallery-photo.webp",
+      "url": "https://static.wixstatic.com/media/899a9e_19e48d8b5df145e38123d4c1243a85d4%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/899a9e_19e48d8b5df145e38123d4c1243a85d4%7Emv2.jpg",
+      "width": 1773,
+      "height": 1330,
+      "source_page": "https://www.glassworksofestespark.com/"
+    },
+    "slug": "patterson-glassworks-studio-gallery"
+  },
+  {
+    "name": "Inspired Art Experiences",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.inspiredartexperiences.com/",
+    "email": "inspiredartexperiences@gmail.com",
+    "story": "Inspired Art Experiences makes creative activities approachable through classes, studio sessions and take-home art kits. Its projects span techniques such as acrylic pouring, collage and metal embossing, providing visitors and residents with ways to make their own art.",
+    "about": "https://www.inspiredartexperiences.com/",
+    "contact": "https://www.inspiredartexperiences.com/service-page/inspired-studio-pass-full-day",
+    "mkt": "profile-inspired-art-experiences.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/inspired-art-experiences-logo.webp",
+      "url": "https://static.wixstatic.com/media/cfc7f3_caf5842bc5744b8a9835f27b3748c9cd~mv2.png/v1/fill/w_224,h_68,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Inspired%20logo%20for%20aprons_edited_edited_p.png",
+      "width": 224,
+      "height": 68,
+      "source_page": "https://www.inspiredartexperiences.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/inspired-art-experiences-photo.webp",
+      "url": "https://static.wixstatic.com/media/cfc7f3_76575aac79f64ef882db75fb2e11fab8%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/cfc7f3_76575aac79f64ef882db75fb2e11fab8%7Emv2.jpg",
+      "width": 1773,
+      "height": 1330,
+      "source_page": "https://www.inspiredartexperiences.com/"
+    },
+    "slug": "inspired-art-experiences"
+  },
+  {
+    "name": "Memories Old Time Portraits",
+    "category": "Professional Services",
+    "website": "https://memoriesoldtimeportraits.com/",
+    "email": "memoriesofestespark@gmail.com",
+    "story": "For more than three decades, Memories Old Time Portraits has offered visitors an unusual way to remember their trip to the mountains. The studio invites families and friends to dress in period costumes and pose for a photograph inspired by the Old West.",
+    "about": "https://memoriesoldtimeportraits.com/?page_id=16",
+    "contact": "https://memoriesoldtimeportraits.com/?page_id=16",
+    "mkt": "profile-memories-old-time-portraits.html",
+    "location": null,
+    "photo": {
+      "path": "assets/businesses/memories-old-time-portraits-photo.webp",
+      "url": "https://i0.wp.com/memoriesoldtimeportraits.com/wp-content/uploads/2023/11/motp-scaled.jpg?fit=828%2C1024&ssl=1",
+      "width": 828,
+      "height": 1024,
+      "source_page": "https://memoriesoldtimeportraits.com/"
+    },
+    "slug": "memories-old-time-portraits"
+  },
+  {
+    "name": "The Ore Cart Rock Shop",
+    "category": "Shopping & Gifts",
+    "website": "https://orecart.com/",
+    "email": "info@orecart.com",
+    "story": "The Ore Cart is a family-run rock shop that has occupied the same Estes Park location since 1972. Its collection brings together minerals, rocks and related items, giving casual visitors and serious collectors a chance to explore natural treasures.",
+    "about": "https://orecart.com/about/",
+    "contact": "https://www.visitestespark.com/listings/the-ore-cart-rock-shop/308/",
+    "mkt": "profile-the-ore-cart-rock-shop.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/the-ore-cart-rock-shop-logo.webp",
+      "url": "https://orecart.com/wp-content/uploads/2023/05/logo-orecart-website.png",
+      "width": 752,
+      "height": 585,
+      "source_page": "https://orecart.com/"
+    },
+    "slug": "the-ore-cart-rock-shop"
+  },
+  {
+    "name": "The Taffy Shop",
+    "category": "Food & Drink",
+    "website": "https://originaltaffyshop.com/",
+    "email": "info@thetaffyshop.com",
+    "story": "The Taffy Shop has made saltwater taffy in downtown Estes Park since 1935. Its candy is still prepared in small batches using the longstanding recipe, with adjustments made for local conditions. The shop’s enduring tradition has become part of many families’ visits to town.",
+    "about": "https://originaltaffyshop.com/",
+    "contact": "https://originaltaffyshop.com/weddings---special-orders.php",
+    "mkt": "profile-the-taffy-shop.html",
+    "location": null,
+    "photo": {
+      "path": "assets/businesses/the-taffy-shop-photo.webp",
+      "url": "https://originaltaffyshop.com/resources/2026%2091st%20year%20banner%20with%20seal.jpg.cropped790x250o0%2C0s790x250.jpg",
+      "width": 790,
+      "height": 250,
+      "source_page": "https://originaltaffyshop.com/"
+    },
+    "slug": "the-taffy-shop"
+  },
+  {
+    "name": "Laura’s Fine Candies",
+    "category": "Food & Drink",
+    "website": "https://laurasestespark.com/",
+    "email": "eric@laurasestespark.com",
+    "story": "Laura’s is a family-owned Estes Park confectionery whose candy-making tradition dates to 1970. Its team continues making gourmet sweets in small batches with copper kettles and wooden paddles. The business has expanded into shipping its confections to customers beyond the mountains.",
+    "about": "https://laurasestespark.com/",
+    "contact": "https://www.visitestespark.com/listings/lauras-fine-candies/246/",
+    "mkt": "profile-laura-s-fine-candies.html",
+    "location": null,
+    "photo": {
+      "path": "assets/businesses/lauras-fine-candies-photo.webp",
+      "url": "https://laurasestespark.com/cdn/shop/files/Lauras_Website_Headers_Images_StoreFront_v2_1200x.png?v=1614732861",
+      "width": 1200,
+      "height": 416,
+      "source_page": "https://laurasestespark.com/"
+    },
+    "slug": "lauras-fine-candies"
+  },
+  {
+    "name": "Estes Village",
+    "category": "Shopping & Gifts",
+    "website": "https://estesvillageshop.com/",
+    "email": "villageestes@gmail.com",
+    "story": "Estes Village offers gifts and souvenirs inspired by Colorado and the mountain community. Its downtown shop showcases a mix of handcrafted items, distinctive keepsakes and Colorado-themed finds.",
+    "about": "https://estesvillageshop.com/",
+    "contact": "https://estesvillageshop.com/",
+    "mkt": "profile-estes-village.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/estes-village-logo.webp",
+      "url": "https://estesvillageshop.com/estesvillagelogo.png",
+      "width": 447,
+      "height": 447,
+      "source_page": "https://estesvillageshop.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/estes-village-photo.webp",
+      "url": "https://estesvillageshop.com/hero.jpg",
+      "width": 1200,
+      "height": 798,
+      "source_page": "https://estesvillageshop.com/"
+    },
+    "slug": "estes-village"
+  },
+  {
+    "name": "The Christmas Shoppe",
+    "category": "Shopping & Gifts",
+    "website": "https://thechristmasshops.com/",
+    "email": "alltheelves@thechristmasshops.com",
+    "story": "A family-owned holiday business established in 1969 grew from a small Christmas shop into two Estes Park stores. It specializes in ornaments, nutcrackers, collectible villages, clocks and holiday pieces that can become part of a family’s own traditions.",
+    "about": "https://thechristmasshops.com/pages/a-christmas-tradition-since-1969",
+    "contact": "https://thechristmasshops.com/pages/faq",
+    "mkt": "profile-the-christmas-shoppe.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/the-christmas-shoppe-logo.webp",
+      "url": "https://thechristmasshops.com/cdn/shop/files/No_BG_Logo.png?v=1732069058&width=320",
+      "width": 320,
+      "height": 96,
+      "source_page": "https://thechristmasshops.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/the-christmas-shoppe-photo.webp",
+      "url": "https://thechristmasshops.com/cdn/shop/files/ab8c0994-5ee7-4a3d-92e1-9880fa8437ad_832x448.png?v=1736972909",
+      "width": 832,
+      "height": 448,
+      "source_page": "https://thechristmasshops.com/"
+    },
+    "slug": "the-christmas-shoppe"
+  },
+  {
+    "name": "Nana’s Christmas Cottage",
+    "category": "Shopping & Gifts",
+    "website": "https://thechristmasshops.com/",
+    "email": "alltheelves@thechristmasshops.com",
+    "story": "Nana’s Christmas Cottage is one of the two destinations in the family-owned Christmas shopping business in Estes Park. The wider business has served holiday shoppers since 1969, offering ornaments, seasonal collectibles and gifts for people building their own Christmas traditions.",
+    "about": "https://thechristmasshops.com/pages/a-christmas-tradition-since-1969",
+    "contact": "https://www.visitestespark.com/listings/nanas-christmas-cottage/417/",
+    "mkt": "profile-nana-s-christmas-cottage.html",
+    "location": null,
+    "slug": "nanas-christmas-cottage"
+  },
+  {
+    "name": "Fun City",
+    "category": "Things to Do",
+    "website": "https://www.funcityofestes.com/",
+    "email": "funcityofestes@gmail.com",
+    "story": "Fun City offers family entertainment against the backdrop of Estes Park’s mountains. Its attractions include go-karts and other amusement activities suited to a day out together.",
+    "about": "https://www.funcityofestes.com/",
+    "contact": "https://www.funcityofestes.com/",
+    "mkt": "profile-fun-city.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/fun-city-logo.webp",
+      "url": "https://user-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_630,w_1200,f_auto,q_auto/49448/FunCityLogo_RGB_quxveg.png",
+      "width": 200,
+      "height": 149,
+      "source_page": "https://www.funcityofestes.com/"
+    },
+    "slug": "fun-city"
+  },
+  {
+    "name": "Ride-A-Kart & Cascade Creek Mini Golf",
+    "category": "Things to Do",
+    "website": "https://rideakart.com/",
+    "email": "info@rideakart.com",
+    "story": "This family-owned attraction traces its history to 1959 and describes itself as a third-generation operation. Visitors can share classic family entertainment experiences such as go-karts and miniature golf.",
+    "about": "https://rideakart.centeredgeonline.com/",
+    "contact": "https://www.visitestespark.com/listings/ride-a-kart-%26-cascade-creek-mini-golf/8108/",
+    "mkt": "profile-ride-a-kart-cascade-creek-mini-golf.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/ride-a-kart-cascade-creek-mini-golf-logo.webp",
+      "url": "https://rideakart.com/wp-content/uploads/2022/02/logo-r1-lg-1.png",
+      "width": 500,
+      "height": 141,
+      "source_page": "https://rideakart.com/"
+    },
+    "slug": "ride-a-kart-cascade-creek-mini-golf"
+  },
+  {
+    "name": "WildSide 4x4 Tours",
+    "category": "Travel & Outdoors",
+    "website": "https://www.wildside4x4tours.com/",
+    "email": "wildside4x4tours@gmail.com",
+    "story": "WildSide offers guided vehicle tours for people exploring the mountain scenery around Estes Park. Its local guides provide a way to experience routes and landscapes beyond a typical downtown visit. Guests can contact the business directly for tour options.",
+    "about": "https://www.wildside4x4tours.com/",
+    "contact": "https://www.wildside4x4tours.com/contactus",
+    "mkt": "profile-wildside-4x4-tours.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/wildside-4x4-tours-logo.webp",
+      "url": "https://static.wixstatic.com/media/c490c5_d1928f965e5942f9a752b319348f8829~mv2.png/v1/fill/w_258,h_118,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo43%2520(7)_edited_edited.png",
+      "width": 258,
+      "height": 118,
+      "source_page": "https://www.wildside4x4tours.com/"
+    },
+    "slug": "wildside-4x4-tours"
+  },
+  {
+    "name": "Mustang Mountain Coaster",
+    "category": "Things to Do",
+    "website": "https://www.mustangmountaincoaster.com/",
+    "email": "ride@mustangmountaincoaster.com",
+    "story": "Mustang Mountain Coaster offers a mountain-coaster experience in Estes Park. The attraction combines the scenery of the high country with a recreational ride, providing another way for visitors to enjoy the mountain setting.",
+    "about": "https://www.mustangmountaincoaster.com/",
+    "contact": "https://www.visitestespark.com/listings/mustang-mountain-coaster/6199/",
+    "mkt": "profile-mustang-mountain-coaster.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/mustang-mountain-coaster-logo.webp",
+      "url": "https://www.mustangmountaincoaster.com/wp-content/uploads/2023/10/MMC-Logo.png",
+      "width": 1285,
+      "height": 766,
+      "source_page": "https://www.mustangmountaincoaster.com/"
+    },
+    "slug": "mustang-mountain-coaster"
+  },
+  {
+    "name": "Sombrero Stables",
+    "category": "Travel & Outdoors",
+    "website": "https://www.sombrero.com/",
+    "email": "sales@sombrero.com",
+    "story": "Sombrero Stables offers horseback riding in the Estes Park area. Its guided rides create an opportunity to explore the mountain landscape on horseback and enjoy a different perspective of Colorado’s outdoors.",
+    "about": "https://www.sombrero.com/",
+    "contact": "https://www.sombrero.com/contact-us",
+    "mkt": "profile-sombrero-stables.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/sombrero-stables-logo.webp",
+      "url": "https://static.wixstatic.com/media/ea88ef_5fd140531cdd47f091481d2fc50a6f14~mv2.png/v1/fill/w_297,h_106,al_c,q_85,usm_2.00_1.00_0.00,enc_avif,quality_auto/imageonline-co-invertedimage.png",
+      "width": 297,
+      "height": 106,
+      "source_page": "https://www.sombrero.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/sombrero-stables-photo.webp",
+      "url": "https://static.wixstatic.com/media/ea88ef_79fe229381734798b30e000d5cfb778a~mv2.jpg/v1/fill/w_1280,h_406,al_c/ea88ef_79fe229381734798b30e000d5cfb778a~mv2.jpg",
+      "width": 1280,
+      "height": 406,
+      "source_page": "https://www.sombrero.com/"
+    },
+    "slug": "sombrero-stables"
+  },
+  {
+    "name": "National Park Gateway Stables",
+    "category": "Travel & Outdoors",
+    "website": "https://www.skhorses.com/",
+    "email": "jessi@skhorses.com",
+    "story": "Located near the Fall River entrance to Rocky Mountain National Park, National Park Gateway Stables offers horseback riding in the surrounding landscape. Its location makes it a fitting starting point for a mountain riding experience.",
+    "about": "https://www.skhorses.com/",
+    "contact": "https://www.visitestespark.com/listings/national-park-gateway-stables/7470/",
+    "mkt": "profile-national-park-gateway-stables.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/national-park-gateway-stables-logo.webp",
+      "url": "https://skhorses.com/images/npgs-logo-white.png",
+      "width": 452,
+      "height": 87,
+      "source_page": "https://skhorses.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/national-park-gateway-stables-photo.webp",
+      "url": "https://skhorses.com/images/slider1/team-shot.jpg",
+      "width": 1183,
+      "height": 787,
+      "source_page": "https://skhorses.com/"
+    },
+    "slug": "national-park-gateway-stables"
+  },
+  {
+    "name": "Estes Park Aerial Tramway",
+    "category": "Things to Do",
+    "website": "https://estestram.com/",
+    "email": "info@estestram.com",
+    "story": "The Estes Park Aerial Tramway gives visitors a different view of the mountain valley from above. This longstanding local destination connects the town with a scenic overlook on Prospect Mountain.",
+    "about": "https://estestram.com/",
+    "contact": "https://www.visitestespark.com/listings/estes-park-aerial-tramway/510/",
+    "mkt": "profile-estes-park-aerial-tram.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/estes-park-aerial-tramway-logo.webp",
+      "url": "https://estestram.com/img/estestram-160.webp",
+      "width": 160,
+      "height": 205,
+      "source_page": "https://estestram.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/estes-park-aerial-tramway-photo.webp",
+      "url": "https://estestram.com/img/view.webp",
+      "width": 4031,
+      "height": 3023,
+      "source_page": "https://estestram.com/"
+    },
+    "slug": "estes-park-aerial-tramway"
+  },
+  {
+    "name": "Cinnamon’s Bakery",
+    "category": "Food & Drink",
+    "website": "https://cinnamonsestespark.com/",
+    "email": "brian@cinnamonsestespark.com",
+    "story": "Cinnamon’s opened in 2016 with a focus on fresh cinnamon rolls. The Estes Park bakery welcomes both local residents and visitors seeking a warm, freshly made treat.",
+    "about": "https://cinnamonsestespark.com/",
+    "contact": "https://cinnamonsestespark.com/estes-park-cinnamon-s-bakery-locations",
+    "mkt": null,
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/cinnamons-bakery-logo.webp",
+      "url": "https://static.spotapps.co/website_images/ab_websites/103772_website/logo_new.png",
+      "width": 400,
+      "height": 399,
+      "source_page": "https://cinnamonsestespark.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/cinnamons-bakery-photo.webp",
+      "url": "https://static.spotapps.co/spots/06/f90bbcc0a74e29af016fac87f40d18/full",
+      "width": 800,
+      "height": 800,
+      "source_page": "https://cinnamonsestespark.com/"
+    },
+    "slug": "cinnamons-bakery"
+  },
+  {
+    "name": "The Spice Rack",
+    "category": "Food & Drink",
+    "website": "https://thespicerack.co/",
+    "email": "thespicerack.co@gmail.com",
+    "story": "Andrea Baran founded The Spice Rack to bring an artistic, French-inspired approach to baking in Estes Park. The bakery makes its dough on site and offers both sweet and savory pastries along Highway 66.",
+    "about": "https://thespicerack.co/estes-park-the-spice-rack-about",
+    "contact": "https://thespicerack.co/estes-park-the-spice-rack-about",
+    "mkt": null,
+    "location": null,
+    "slug": "the-spice-rack"
+  },
+  {
+    "name": "The Notchtop Bakery & Cafe",
+    "category": "Food & Drink",
+    "website": "https://www.thenotchtop.com/",
+    "email": "notchtopestespark@gmail.com",
+    "story": "The Notchtop is a local Estes Park bakery and cafe serving breakfast and lunch. It also offers catering for gatherings, providing another way for residents and visitors to enjoy its food.",
+    "about": "https://www.thenotchtop.com/",
+    "contact": "https://www.thenotchtop.com/contact-us",
+    "mkt": null,
+    "location": null,
+    "slug": "the-notchtop-bakery-cafe"
+  },
+  {
+    "name": "Avant Garde Aleworks",
+    "category": "Food & Drink",
+    "website": "https://avantgardealeworks.com/",
+    "email": "info@avantgardealeworks.com",
+    "story": "Established in 2019, this family-founded Estes Park brewery began with an idea for a welcoming gathering place built around creative brewing and community. Its offerings include rotating craft beers alongside a taproom and patio that bring people together.",
+    "about": "https://avantgardealeworks.com/about",
+    "contact": "https://avantgardealeworks.com/",
+    "mkt": null,
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/avant-garde-aleworks-logo.webp",
+      "url": "https://avantgardealeworks.com/assets/img/brand/avant-garde-client-logo-white-300.webp",
+      "width": 300,
+      "height": 324,
+      "source_page": "https://avantgardealeworks.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/avant-garde-aleworks-photo.webp",
+      "url": "https://avantgardealeworks.com/assets/img/ingested/email-uid-805-20260617/imperial-stout-mountain-hero.webp",
+      "width": 1600,
+      "height": 1164,
+      "source_page": "https://avantgardealeworks.com/"
+    },
+    "slug": "avant-garde-aleworks"
+  }
+]
