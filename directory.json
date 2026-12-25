@@ -896,5 +896,84 @@
       "path": "assets/businesses/joseph-hemphill-photography-logo.webp"
     },
     "slug": "joseph-hemphill-photography"
+  },
+  {
+    "name": "Geoff Clark",
+    "category": "Musicians & Bands",
+    "website": "https://www.gclarkguitar.com/",
+    "email": "gclarkguitar@gmail.com",
+    "story": "Geoff Clark grew up in a musical family in southern Louisiana, where he encountered a wide variety of musical traditions. Now living in Estes Park, the guitarist and songwriter draws on Americana, Irish folk, alternative country and rock in solo performances across Colorado and beyond.",
+    "about": "https://www.gclarkguitar.com/bio",
+    "contact": "https://www.gclarkguitar.com/bio",
+    "mkt": null,
+    "location": "Estes Park, Colorado",
+    "logo": {
+      "path": "assets/businesses/geoff-clark-logo.webp",
+      "url": "https://static.wixstatic.com/media/0e4a4f_7c0df37b9b75410cb69e6fdead1da650~mv2.jpg",
+      "source_page": "https://www.gclarkguitar.com/",
+      "width": 540,
+      "height": 269
+    },
+    "slug": "geoff-clark"
+  },
+  {
+    "name": "Jason Lenz",
+    "category": "Musicians & Bands",
+    "website": "https://www.jasonlenzmusic.com/",
+    "email": "jasonlenzmusic@gmail.com",
+    "story": "Jason Lenz was raised by musicians and first learned tuba before expanding his skills to bass and other instruments. After years of professional musical service, he established his performance practice in Estes Park. His solo sets build layered arrangements in real time through live looping, incorporating guitar, bass, percussion, vocals and improvisation.",
+    "about": "https://www.jasonlenzmusic.com/bio",
+    "contact": "https://www.jasonlenzmusic.com/",
+    "mkt": null,
+    "location": "Estes Park, Colorado",
+    "slug": "jason-lenz"
+  },
+  {
+    "name": "Jon Pickett",
+    "category": "Musicians & Bands",
+    "website": "https://jonpickettmusic.com/",
+    "email": "nomadjonny@yahoo.com",
+    "story": "Originally from Dayton, Ohio, Jon Pickett moved to Estes Park and developed a music career alongside his interests in environmental education and outdoor recreation. A songwriter, guitarist and upright bassist, he is a founding member of the bluegrass group Chain Station and also performs solo acoustic originals and imaginative covers.",
+    "about": "https://jonpickettmusic.com/bio",
+    "contact": "https://jonpickettmusic.com/contact",
+    "mkt": null,
+    "location": "Estes Park, Colorado",
+    "slug": "jon-pickett"
+  },
+  {
+    "name": "Greg Miles Art",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.gregmilesart.com/",
+    "email": "Greg@GregMilesArt.com",
+    "story": "Greg Miles grew up on the Texas Gulf Coast and began drawing at a young age. After taking up painting in 1997, he left his work as a chef to pursue art and music. Now based in Estes Park, he creates watercolor and mixed-media work, performs music and teaches watercolor workshops.",
+    "about": "https://www.gregmilesart.com/about",
+    "contact": "https://www.gregmilesart.com/",
+    "mkt": null,
+    "location": "Estes Park, Colorado",
+    "slug": "greg-miles-art"
+  },
+  {
+    "name": "John Long – Blue Gate Garden & Studio",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.jklongart.com/",
+    "email": "jklongart@gmail.com",
+    "story": "Third-generation artist John Long works at Blue Gate Garden and Studio in Estes Park. The rhythms of the mountains and changing seasons inform his abstract paintings and calligraphy. His process emphasizes intuition, and his acrylic work has been exhibited in Colorado and other cities around the United States.",
+    "about": "https://www.jklongart.com/about-the-artist",
+    "contact": "https://www.estesparkarttour.com/johnlong",
+    "mkt": null,
+    "location": "Estes Park, Colorado",
+    "slug": "john-long-blue-gate-garden-studio"
+  },
+  {
+    "name": "Deedee Hampton",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.deedeehamptonart.com/",
+    "email": "deedeehamptonart@gmail.com",
+    "story": "Deedee Hampton creates narrative paintings and playful animal-inspired pieces. Her symbolic imagery explores personal stories and broader cultural experiences, while the animals she encounters around her Rocky Mountain home inform another series. Her creative practice also spans clay, mosaics and other mixed media.",
+    "about": "https://www.deedeehamptonart.com/biography",
+    "contact": "https://www.estesparkarttour.com/deedeehampton",
+    "mkt": null,
+    "location": "Estes Park, Colorado",
+    "slug": "deedee-hampton"
   }
 ]
