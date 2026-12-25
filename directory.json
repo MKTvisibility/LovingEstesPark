@@ -975,5 +975,17 @@
     "mkt": null,
     "location": "Estes Park, Colorado",
     "slug": "deedee-hampton"
+  },
+  {
+    "name": "Lost Penny",
+    "category": "Musicians & Bands",
+    "website": "https://www.lostpennyband.com/",
+    "email": "lostpennyband@gmail.com",
+    "story": "Lost Penny began when mandolin player Erin Dahlby and guitarist Nadine met at a bluegrass jam in Estes Park. After singing together, the duo continued collaborating and expanded into a string band. Vocal harmonies, original folk and Americana songwriting, bluegrass and inventive covers are at the heart of the group, which performs in several lineup configurations.",
+    "about": "https://www.lostpennyband.com/about",
+    "contact": "https://www.lostpennyband.com/",
+    "mkt": null,
+    "location": "Formed in Estes Park, Colorado",
+    "slug": "lost-penny"
   }
 ]
