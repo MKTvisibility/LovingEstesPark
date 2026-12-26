@@ -30,3 +30,12 @@
 
 /* Compact white branding row on desktop; preserve comfortable mobile search targets. */
 @media(min-width:961px){.lln-header .brandrow{padding:9px 0;min-height:0}.lln-header .wordmark{line-height:1.14}.lln-header .search input{padding:8px 14px;line-height:1.45}.lln-header .search button{padding:9px 17px;min-height:42px}}
+
+
+/* Profile headings and separation before related businesses. */
+main.profile :is(h2,.info h3,.article h3):not(:where(.card *,nav *,footer *))::after{
+  content:"";display:block;width:min(100%,4.15em,13rem);aspect-ratio:240 / 19;
+  margin:.14em 0 .32em;background:url("assets/section-sweep.svg") center / contain no-repeat;
+  pointer-events:none;
+}
+main.profile > .section{margin-top:clamp(52px,5vw,72px)}
