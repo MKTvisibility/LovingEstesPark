@@ -42,4 +42,4 @@ main :is(h2, .pet-group h3, .info h3, .story h3, .article h3, .tsw-story h3, .pr
   background: url("assets/section-sweep.svg") center / contain no-repeat;
   pointer-events: none;
 }
-main.profile > .section{margin-top:clamp(52px,5vw,72px)}
+main.profile > .section{margin-top:clamp(72px,7vw,104px)}
