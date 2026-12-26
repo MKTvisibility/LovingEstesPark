@@ -32,10 +32,14 @@
 @media(min-width:961px){.lln-header .brandrow{padding:9px 0;min-height:0}.lln-header .wordmark{line-height:1.14}.lln-header .search input{padding:8px 14px;line-height:1.45}.lln-header .search button{padding:9px 17px;min-height:42px}}
 
 
-/* Profile headings and separation before related businesses. */
-main.profile :is(h2,.info h3,.article h3):not(:where(.card *,nav *,footer *))::after{
-  content:"";display:block;width:min(100%,4.15em,13rem);aspect-ratio:240 / 19;
-  margin:.14em 0 .32em;background:url("assets/section-sweep.svg") center / contain no-repeat;
-  pointer-events:none;
+/* Shared turquoise sweep for section headings and directory group titles. */
+main :is(h2, .pet-group h3, .info h3, .story h3, .article h3, .tsw-story h3, .profile-contact h3, .history-chapters h3, .band h3, .claimarea h3):not(:where(nav *, footer *, .card *, .media-card *, .ll-about aside *, .event-body *, [role="dialog"] *))::after {
+  content: "";
+  display: block;
+  width: min(100%, 4.15em, 13rem);
+  aspect-ratio: 240 / 19;
+  margin: .14em 0 .32em;
+  background: url("assets/section-sweep.svg") center / contain no-repeat;
+  pointer-events: none;
 }
 main.profile > .section{margin-top:clamp(52px,5vw,72px)}
