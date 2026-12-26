@@ -3,5 +3,5 @@ document.querySelectorAll(".menu").forEach(b=>b.addEventListener("click",()=>{co
 (() => {
   if(document.querySelector('script[data-mkt-network-loader]'))return;
   const source=document.currentScript?.src;if(!source)return;
-  const script=document.createElement('script');script.src=new URL('assets/network-navigation.js?v=20261225-communities',source).href;script.dataset.mktNetworkLoader='true';script.defer=true;document.head.append(script);
+  const script=document.createElement('script');script.src=new URL('assets/network-navigation.js?v=20261225-loving-colorado-links',source).href;script.dataset.mktNetworkLoader='true';script.defer=true;document.head.append(script);
 })();
